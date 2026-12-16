@@ -10,6 +10,12 @@ export default function LoveStory() {
     <ol className="timeline">{EVENTS.map(([t, d, p, f], i) => (
       <motion.li key={t} className={i % 2 ? 'r' : 'l'} initial={{ opacity: 0, x: i % 2 ? 60 : -60 }} whileInView={{ opacity: 1, x: 0 }} viewport={{ once: true, margin: '-80px' }} transition={{ duration: 0.9 }}>
         <span className="dot" />
-        <div className="tl-card"><img src={img(f)} alt="" loading="lazy" style={{ objectPosition: '50% 25%' }} /><div><small>{d}</small><h3>{t}</h3><p>{p}</p></div></div>
+        <div className="tl-card"><img
+  src={img(f)}
+  alt={t}
+  loading="eager"
+  decoding="async"
+  style={{ objectPosition: '50% 25%' }}
+/><div><small>{d}</small><h3>{t}</h3><p>{p}</p></div></div>
       </motion.li>))}</ol></section>)
 }

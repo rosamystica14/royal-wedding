@@ -55,7 +55,13 @@ export default function Events() {
               viewport={{ once: true, margin: '-80px' }}
               transition={{ duration: 1.6, ease: [0.2, 0.7, 0.2, 1] }}
             >
-              <img src={img(e.photo)} alt={e.title + ' moment of Aarav and Meera'} loading="lazy" style={{ objectPosition: e.pos }} />
+              <img
+  src={img(e.photo)}
+  alt={e.title + ' moment of Aarav and Meera'}
+  loading="eager"
+  decoding="async"
+  style={{ objectPosition: e.pos }}
+/>
             </motion.div>
           </div>
 
