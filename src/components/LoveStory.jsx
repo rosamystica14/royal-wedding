@@ -8,7 +8,7 @@ const EVENTS = [['The First Meeting', 'March 2019', 'A crowded room, a shared sm
 export default function LoveStory() {
   return (<section className="section story"><h2 className="h2 center">Our Journey</h2>
     <ol className="timeline">{EVENTS.map(([t, d, p, f], i) => (
-      <motion.li key={t} className={i % 2 ? 'r' : 'l'} initial={{ opacity: 0, x: i % 2 ? 60 : -60 }} whileInView={{ opacity: 1, x: 0 }} viewport={{ once: true, margin: '-80px' }} transition={{ duration: 0.9 }}>
+      <motion.li key={t} className={i % 2 ? 'r' : 'l'} initial={false} whileInView={{ opacity: 1, x: 0 }} viewport={{ once: true, margin: '-80px' }} transition={{ duration: 0.9 }}>
         <span className="dot" />
         <div className="tl-card"><img
   src={img(f)}

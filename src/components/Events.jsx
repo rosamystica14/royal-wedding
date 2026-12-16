@@ -50,7 +50,7 @@ export default function Events() {
             <Mandala />
             <motion.div
               className="prog-arch"
-              initial={{ clipPath: 'inset(100% 0 0 0)' }}
+              initial={false}
               whileInView={{ clipPath: 'inset(0% 0 0 0)' }}
               viewport={{ once: true, margin: '-80px' }}
               transition={{ duration: 1.6, ease: [0.2, 0.7, 0.2, 1] }}
