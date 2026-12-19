@@ -15,7 +15,13 @@ export default function LoveStory() {
   alt={t}
   loading="eager"
   decoding="async"
-  style={{ objectPosition: '50% 25%' }}
+  style={{
+    display: 'block',
+    width: '100%',
+    height: '140px',
+    objectFit: 'cover',
+    objectPosition: '50% 25%'
+  }}
 /><div><small>{d}</small><h3>{t}</h3><p>{p}</p></div></div>
       </motion.li>))}</ol></section>)
 }
