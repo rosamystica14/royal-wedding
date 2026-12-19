@@ -6,6 +6,7 @@ const EVENTS = [['The First Meeting', 'March 2019', 'A crowded room, a shared sm
   ['The Proposal', 'December 2025', 'Under a sky of lanterns, one question and the easiest yes.', '07_burgundy'],
   ['The Wedding Celebration', '15 February 2027', 'Surrounded by family, we begin the rest of our story.', '17_ivory']]
 export default function LoveStory() {
+  console.log('Our Story image:', img('07_burgundy'));
   return (<section className="section story"><h2 className="h2 center">Our Journey</h2>
     <ol className="timeline">{EVENTS.map(([t, d, p, f], i) => (
       <motion.li key={t} className={i % 2 ? 'r' : 'l'} initial={false} whileInView={{ opacity: 1, x: 0 }} viewport={{ once: true, margin: '-80px' }} transition={{ duration: 0.9 }}>

@@ -21,15 +21,14 @@ export default function CoupleIntroduction() {
       <div className="cp-grid">
         {/* LEFT: photographs */}
         <div className="cp-photos">
-          <motion.div
-            className="cp-arch"
-            initial={{ clipPath: 'inset(100% 0 0 0)' }}
-            whileInView={{ clipPath: 'inset(0% 0 0 0)' }}
-            viewport={{ once: true, margin: '-60px' }}
-            transition={{ duration: 1.7, ease: [0.2, 0.7, 0.2, 1] }}
-          >
-            <img src={img('01_burgundy')} alt="Aarav and Meera in embrace" loading="lazy" />
-          </motion.div>
+          <div className="cp-arch">
+  <img
+    src={img('01_burgundy')}
+    alt="Aarav and Meera in embrace"
+    loading="eager"
+    decoding="async"
+  />
+</div>
 
           <motion.div className="cp-small" style={{ y: lift }}>
             <motion.img
